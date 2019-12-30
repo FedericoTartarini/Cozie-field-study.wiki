@@ -1,5 +1,3 @@
-# Ubibot WS1 Pro
-
 The Ubibot WS1 Pro is a wireless environmental monitoring station that logs and measures:
 * Temperature
 * Relative humidity
