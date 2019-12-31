@@ -8,3 +8,6 @@ This Wiki contains guides on how to set up the data loggers that were given to y
 
 # Cozie
 * [[Cozie|Cozie]]
+
+# BEARS
+* [[BEARS Android App|BEARS]]
