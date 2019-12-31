@@ -21,10 +21,8 @@ We ask you to please provide as accurate data as possible and to notify as soon 
 - After lunch in the afternoon he/she completes three surveys while at his/her desk.
 - Finally the participants goes home and completes three surveys, one before dinner, one while watching a movie and one in the bedroom. (Please try to complete as many surveys as possible while in same room as the environmental logger). 
 
-> During this typical day, Person(A) logged a total of 10 surveys (minimum average requirement 6 per day):
-> - 3 data points at home
-> - 5 data points at work
-> - 2 survey in other location (bedroom and while commuting)
+> During this typical day, Person(A) logged a total of 10 surveys (minimum average requirement is 6 surveys per day):
+> 3 data points at home; 5 data points at work; 2 survey in other location (bedroom and while commuting)
 
 ## Study completion
 At the end of the study you will receive a gift voucher has stated in the consent form you previously signed. If you would like to hold onto your Fitbit after the experiment, then we can discuss that option too. 
