@@ -1,0 +1,23 @@
+The BEARS app has been designed to scan when your phone is in the near proximity of one of the BLE beacons that was given to you.
+
+* Do not force close the app.
+* Allow app to run in the background. If you want to can remove the notification.
+* Keep Bluetooth on at all times.
+* If your phone goes into Battery Save Mode please `Stop` then `Start` scanning in BEARS app using the button bottom right corner.
+
+# Installation and Setup
+1. Install the app from the Play Store via the link that was provided to you.
+2. Open the app
+3. Click button top right corner (three dots) and then click `Settings`
+4. Enter your: 
+   * user ID (e.g. cherekXX). Where XX is the number on your Fitbit.
+   * beacons ID that have been provided to you
+   * post request URL
+5. Exit Settings menu using the left arrow, top left corner
+6. Press on `Stop` button bottom right corner
+6. Press on `Start` button bottom right corner
+
+
+
+
+
