@@ -4,6 +4,7 @@ The BEARS app has been designed to scan when your phone is in the near proximity
 * Allow app to run in the background. If you want to can remove the notification.
 * Keep Bluetooth on at all times.
 * If your phone goes into Battery Save Mode please `Stop` then `Start` scanning in BEARS app using the button bottom right corner.
+* The application does not work when the phone is in `flight mode` or `Bluetooth is OFF`.
 
 <p align="center">
   <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/bears-overview.png">
