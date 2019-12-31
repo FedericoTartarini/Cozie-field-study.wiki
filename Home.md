@@ -5,3 +5,6 @@ This Wiki contains guides on how to set up the data loggers that were given to y
 # Environmental loggers
 * [[Ubibot WS1 Pro|Ubibot WS1 Pro]]
 * [[Netatmo Smart Home Weather Station|Netatmo Station]]
+
+# Cozie
+* [[Cozie|Cozie]]
