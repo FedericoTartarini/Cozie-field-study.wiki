@@ -5,8 +5,6 @@ The BEARS app has been designed to scan when your phone is in the near proximity
 * Keep Bluetooth on at all times.
 * If your phone goes into Battery Save Mode please `Stop` then `Start` scanning in BEARS app using the button bottom right corner.
 
-[[/images/wiki/bears_overview.png|BEARS app screenshots]]
-
 # Installation and Setup
 1. Install the app from the Play Store via the link that was provided to you.
 2. Open the app
