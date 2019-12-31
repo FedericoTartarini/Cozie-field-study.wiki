@@ -12,6 +12,20 @@ We ask you to please provide as accurate data as possible and to notify as soon 
 * Please do not complete the questionnaire if you are sick or unwell.
 * If you are travelling, you do not need to complete the questionnaire very often.
 
+## Example Typical Day
+
+`Participant A` wakes up in the morning, deactivate the flight mode, and wears its Fitbit.
+- After breakfast completes one survey.
+- On the way to work completes another survey after he/she has been commuting on the same vehicle (MRT, Bus, Taxi) for approximately 10 minutes.
+- While at work in the morning completes two surveys while at his/her desk, then goes for lunch.
+- After lunch in the afternoon he/she completes three surveys while at his/her desk.
+- Finally the participants goes home and completes three surveys, one before dinner, one while watching a movie and one in the bedroom. (Please try to complete as many surveys as possible while in same room as the environmental logger). 
+
+> During this typical day, Person(A) logged a total of 10 surveys (minimum average requirement 6 per day):
+> - 3 data points at home
+> - 5 data points at work
+> - 2 survey in other location (bedroom and while commuting)
+
 ## Study completion
 At the end of the study you will receive a gift voucher has stated in the consent form you previously signed. If you would like to hold onto your Fitbit after the experiment, then we can discuss that option too. 
 
