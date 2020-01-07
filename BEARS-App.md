@@ -1,5 +1,6 @@
 The BEARS app has been designed to scan when your phone is in the near proximity of one of the BLE beacons that was given to you.
 
+Please no not:
 * Do not force close the app.
 * Allow app to run in the background. If you want to can remove the notification.
 * Keep Bluetooth on at all times.
