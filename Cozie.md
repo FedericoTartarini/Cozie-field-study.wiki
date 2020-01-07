@@ -1,6 +1,9 @@
 You can use this [link to download](https://gallery.fitbit.com/details/91bf2673-d158-40a0-9e9f-605817aa1528) to download the clock face.
 
-# Questionnaire
+# Survey flow
+Initially you are given the option to choose `Comfy` or `Not Comfy`. After which, a series of more detailed prompts corresponding to the various comfort parameters will follow. Once you have answered all the questions, the screen will display `Your feedback has been received`.
+
+# Questions to select
 1. _Thermal preference_ - Please report if you like the thermal environment around you as it is, or if you prefer to be cooler or warmer.
 2. _Indoor Outdoor_ - Are you indoor (inside building, MRT, shopping mall, Taxi, Car, Boat) or outdoor (beach, park, balcony, boat outdoor)
 3. _Where are you?_ - Select `Home` only if in the same room as the environmental sensor, `Work` only if in the same room and near the environmental sensor, `Other` for all other locations.
