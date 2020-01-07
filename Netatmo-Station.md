@@ -6,6 +6,10 @@ The Netatmo Smart Home Weather Station is a wireless environmental monitoring st
 
 More information can be found on the [Netatmo website](https://www.netatmo.com/en-us/weather/weatherstation).
 
+<p align="center">
+  <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/netatmo.png" width=500>
+</p>
+
 # Setting up the station
 1. Install the Netatmo App ([Play Store](https://play.google.com/store/apps/details?id=com.netatmo.netatmo&hl=en), [Apple Store](https://apps.apple.com/us/app/netatmo-weather/id532538499))
 2. Log in using your credentials provided (BUDS username and password)
