@@ -9,6 +9,10 @@ You can use this [link to download](https://gallery.fitbit.com/details/91bf2673-
 6. _Activity previous 10 minutes_ - Pick the image that best describes your activity over the past 10 minutes.
 7. _Any changes location/activity_ - Have you changed any of the following: location, clothing, activity or had a meal in the last 10-minutes?
 
+<p align="center">
+  <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/cozie_flow.png">
+</p>
+
 
 # Additional notes
 The Fitbit battery should last for approximately 4 days. The gray bar at the top shows the battery status. Alternatively you can check the battery status in the Fitbit app.
