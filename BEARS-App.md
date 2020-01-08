@@ -1,4 +1,4 @@
-The BEARS app [Play Store](https://play.google.com/store/apps/details?id=org.altbeacon.scanner&hl=en) has been designed to scan when your phone is in the near proximity of one of the BLE beacons that was given to you.
+The [BEARS app](https://play.google.com/store/apps/details?id=org.altbeacon.scanner&hl=en) has been designed to scan when your phone is in the near proximity of one of the BLE beacons that was given to you.
 
 Please no not:
 * Do not force close the app.
