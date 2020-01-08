@@ -39,3 +39,6 @@ Please note that the [Fitbit](https://play.google.com/store/apps/details?id=com.
 
 ## BEARS
 * [[BEARS Android App|BEARS App]]
+
+## Telegram
+* [[Telegram messaging and Telegram Bot|Telegram]]
