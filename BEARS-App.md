@@ -1,4 +1,4 @@
-The BEARS app has been designed to scan when your phone is in the near proximity of one of the BLE beacons that was given to you.
+The BEARS app [Play Store](https://play.google.com/store/apps/details?id=org.altbeacon.scanner&hl=en) has been designed to scan when your phone is in the near proximity of one of the BLE beacons that was given to you.
 
 Please no not:
 * Do not force close the app.
@@ -12,13 +12,13 @@ Please no not:
 </p>
 
 # Installation and Setup
-1. Install the app from the Play Store via the link that was provided to you.
+1. Install the app from the [Play Store](https://play.google.com/store/apps/details?id=org.altbeacon.scanner&hl=en).
 2. Open the app
 3. Click button top right corner (three dots) and then click `Settings`
 4. Enter your: 
    * user ID (e.g. cherekXX). Where XX is the number on your Fitbit.
-   * beacons ID that have been provided to you
-   * post request URL
+   * beacons ID that have been provided to you, or ask the [[Telegram Bot|Telegram]]
+   * post request URL, or ask the [[Telegram Bot|Telegram]]
 5. Exit Settings menu using the left arrow, top left corner
 6. Press on `Stop` button bottom right corner
 6. Press on `Start` button bottom right corner
