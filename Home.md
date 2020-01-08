@@ -28,7 +28,7 @@ We ask you to please provide as accurate data as possible and to notify as soon 
 At the end of the study you will receive a gift voucher has stated in the consent form you previously signed. If you would like to hold onto your Fitbit after the experiment, then we can discuss that option too. 
 
 # Equipment and Apps
-Please note that the [Fitbit](https://play.google.com/store/apps/details?id=com.fitbit.FitbitMobile&hl=en_SG) and the BEARS apps must be installed on your phone and running in the background for the whole duration of the study. In addition, we would highly recommend that you also install the [Telegram App](https://play.google.com/store/apps/details?id=org.telegram.messenger&hl=en_SG). When prompted, please *allow all applications to use your location*, and Bluetooth capabilities.
+Please note that the [Fitbit](https://play.google.com/store/apps/details?id=com.fitbit.FitbitMobile&hl=en_SG) and the BEARS apps must be installed on your phone and running in the background for the whole duration of the study. In addition, we would highly recommend that you also install the [Telegram App](https://play.google.com/store/apps/details?id=org.telegram.messenger&hl=en_SG). When prompted, please **allow all applications to use your location**, and Bluetooth capabilities.
 
 ## Environmental loggers
 * [[Ubibot WS1 Pro|Ubibot WS1 Pro]]
