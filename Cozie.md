@@ -33,6 +33,10 @@ To modify the settings follow instructions below:
 5. Select `Cozie` clock face in the bottom bar.
 6. Click on `Settings`
 
+<p align="center">
+  <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/fitbit_flow_clock_face.png">
+</p>
+
 ## User ID
 cherekXX (XX is the number on your Fitbit)
 
