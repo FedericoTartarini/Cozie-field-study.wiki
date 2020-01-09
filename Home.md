@@ -4,7 +4,7 @@ Welcome to the Cozie-field-study wiki! This Wiki contains guides on how to set u
 We ask you to please provide as accurate data as possible and to notify as soon as possible if there are any issues. __Please do not game the system__. The results of this experiment will be used to develop human thermal comfort models and will be used to inform the design of future sustainable buildings in the tropics. Trying to cheat the system will alter our database and affect this future outlook. Remember that you can withdraw from the study at any time.  
 
 ## Important notes
-* You should try to complete at least 42 questionnaires, using Cozie, per week.
+* You should complete at least 42 questionnaires, using Cozie, per week.
 * Do not provide more than 6 responses per hour.
 * Approximately 80% of the questionnaires should be completed when in proximity of an environmental logger (e.g. Netatmo, Ubibot).
 * Please ensure that the iButton is in contact with your skin at all time. Do not wear the watch loose.
