@@ -8,12 +8,10 @@ The Ubibot WS1 Pro is a wireless environmental monitoring station that logs and 
 More information can be found on the [Ubibot website](https://www.ubibot.io/ubibot-ws1pro/).
 
 # Setting up the station
-1. Install the Ubibot App ([Play Store](https://play.google.com/store/apps/details?id=com.cloudforce.ubibot&hl=en), [Apple Store](https://apps.apple.com/us/app/ubibot/id1237146577))
-2. Log in using your credentials (BUDS username and password)
-
 ## Set up the station for the first time
 Follow these steps:
-1. Install the Ubibot App and log in.
+1. Install the Ubibot App ([Play Store](https://play.google.com/store/apps/details?id=com.cloudforce.ubibot&hl=en), [Apple Store](https://apps.apple.com/us/app/ubibot/id1237146577))
+2. Log in using your credentials (BUDS username and password)
 2. Click on Setup Device (bottom bar) > Add New Device.
 3. Follow the instructions provided.
 
@@ -30,7 +28,8 @@ Follow these steps:
 </p>
 
 ## Change the Wi-Fi network
-1. Install the Ubibot App and log in.
+1. Install the Ubibot App ([Play Store](https://play.google.com/store/apps/details?id=com.cloudforce.ubibot&hl=en), [Apple Store](https://apps.apple.com/us/app/ubibot/id1237146577))
+2. Log in using your credentials (BUDS username and password)
 2. Click on Setup Device (bottom bar) > Change device Network.
 3. Follow the instructions provided.
 
