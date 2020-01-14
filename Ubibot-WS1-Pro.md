@@ -1,3 +1,5 @@
+**IMPORTANT!!! please make sure that the Ubibot is not exposed to direct solar radiation, radiation from neighboring heat sources, and is not installed above radiators or under air conditioners. Please install the Ubibot at desk height, i.e. between 60 and 110 cm**
+
 The Ubibot WS1 Pro is a wireless environmental monitoring station that logs and measures:
 * Temperature
 * Relative humidity
