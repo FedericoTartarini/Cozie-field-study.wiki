@@ -16,14 +16,27 @@ Follow these steps:
 1. Install the Ubibot App and log in.
 2. Click on Setup Device (bottom bar) > Add New Device.
 3. Follow the instructions provided.
+
+<p align="center">
+  <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/ubibot_add_device.png" width=500>
+</p>
+
 4. A new channel should appear. That is the station you have just configured.
 5. Click on the channel, then use the top bar click on settings. If setting is hidden, click on the right arrow. 
 6. Change Data Sync to 5 Minutes.
+
+<p align="center">
+  <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/ubibot_change_sync.png" width=500>
+</p>
 
 ## Change the Wi-Fi network
 1. Install the Ubibot App and log in.
 2. Click on Setup Device (bottom bar) > Change device Network.
 3. Follow the instructions provided.
+
+<p align="center">
+  <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/ubibot_change_network.png" width=500>
+</p>
 
 ## Additional notes
 You can change the units by clicking the power button twice in the Ubibot station.
