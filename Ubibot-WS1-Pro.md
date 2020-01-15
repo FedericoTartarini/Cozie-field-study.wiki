@@ -7,6 +7,8 @@ The Ubibot WS1 Pro is a wireless environmental monitoring station that logs and 
 
 More information can be found on the [Ubibot website](https://www.ubibot.io/ubibot-ws1pro/).
 
+Please note that the Ubibot cannot connect to 5GHz and Enterprise networks. It can only connect to 2.4 GHz networks (the standard Wi-Fi that you should have at home).
+
 # Setting up the station
 ## Set up the station for the first time
 Follow these steps:
