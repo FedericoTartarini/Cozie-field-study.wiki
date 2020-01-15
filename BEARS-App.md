@@ -17,8 +17,8 @@ Please no not:
 3. Click button top right corner (three dots) and then click `Settings`
 4. Enter your: 
    * user ID (e.g. cherekXX). Where XX is the number on your Fitbit.
-   * beacons ID that have been provided to you, or ask the [[Telegram Bot|Telegram]]
-   * post request URL, or ask the [[Telegram Bot|Telegram]]
+   * beacons ID that have been provided to you,  or ask to the [[Telegram Bot|Telegram]] by sending it a text with the body `work beacon id` or `home beacon id`.
+   * post request URL that has been provided to you, or ask to the [[Telegram Bot|Telegram]] by sending it a text with the body `url bears`.
 5. Exit Settings menu using the left arrow, top left corner
 6. Press on `Stop` button bottom right corner
 6. Press on `Start` button bottom right corner
