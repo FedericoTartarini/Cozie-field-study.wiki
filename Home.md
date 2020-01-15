@@ -42,3 +42,6 @@ Please note that the [Fitbit](https://play.google.com/store/apps/details?id=com.
 
 ## Telegram
 * [[Telegram messaging and Telegram Bot|Telegram]]
+
+# On-boarding 
+Use [[this link|On-boarding]] to access a detailed description of the on-boarding process.
