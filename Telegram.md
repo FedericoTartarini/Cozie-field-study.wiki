@@ -16,7 +16,7 @@ For each field study a new Telegram Bot will be created. Please refer to the tab
 ## How to communicate with the Bot
 You can send to the Bot a list of predefined requests and the Bot will reply to your request in within few minutes. Remember the Bot is not a person is a computer. If you want to know which requests you can type `Help` and send the Bot a message. The Bot will send you the list of commands allowed. If you send him a request that it does not know how to handle it, the Bot will send you a list of the requests available.
 
-For example you can ask the Telegram Bot to send you the POST URL that needs to be entered in the BEARS app, by sending the Bot a message with the body: `URL BEARS`.
+**For example you can ask the Telegram Bot to send you the POST URL that needs to be entered in the BEARS app, by sending the Bot a message with the body: `URL BEARS`.**
 
 ## Automatic messages sent to you by the Bot
 Occasionally you may also receive some messages from the Bot. For example the Bot will be used to:
