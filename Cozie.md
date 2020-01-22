@@ -25,6 +25,8 @@ Please ensure that the Wi-Fi, Bluetooth and Location services are turned on at a
 On the bottom left hand corner, a queue symbol (qxx) may be displayed whenever you finish recording a feedback. The number indicates the number of votes in the queue. The symbol should disappear whenever your Fitbit syncs with the app, if it does not disappear, try to manually sync the watch with the app and/or close and re-open the Fitbit app. If the q symbol does not disappear after a day or two please contact the main PI.
 
 # Cozie settings
+If you have not done it already please use this [link to download](https://gallery.fitbit.com/details/91bf2673-d158-40a0-9e9f-605817aa1528) to download the clock face.
+
 To modify the settings follow instructions below: 
 1. Open the Fitbit app. 
 2. Click on the face icon (top left corner). 
