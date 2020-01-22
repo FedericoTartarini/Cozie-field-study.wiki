@@ -8,6 +8,11 @@ We ask you to please provide as accurate data as possible and to notify as soon 
 * Do not provide more than 6 responses per hour.
 * Approximately 80% of the questionnaires should be completed when in proximity of an environmental logger (e.g. Netatmo, Ubibot).
 * Please ensure that the iButton is in contact with your skin at all time. Do not wear the watch loose.
+
+<p align="center">
+  <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/ibuttons_fitbit.png">
+</p>
+
 * You do not have to wear the Fitbit at night time. However, please wear it if it does not bother you so you can track your sleep.
 * Please do not complete the questionnaire if you are sick or unwell.
 * If you are travelling, you do not need to complete the questionnaire very often.
