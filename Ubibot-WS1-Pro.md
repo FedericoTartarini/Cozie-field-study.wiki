@@ -27,7 +27,7 @@ Follow these steps:
 7. Select "Connect to Device WiFi" and select "Ubibot" from your phone's list of networks
 
 <p align="center">
-  <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/Ubibot_Settings.png" width=500>
+  <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/Ubibot_Settings.jpg" width=500>
 </p>
 
 8. Back on the Ubibot app, select "Start Connecting Ubibot-xxxxx"
