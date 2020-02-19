@@ -5,7 +5,7 @@ We ask you to please provide as accurate data as possible and to notify as soon 
 
 ## Important notes
 * You should complete at least 42 questionnaires, using Cozie, per week.
-* Do not provide more than 6 responses per hour.
+* Do not provide more than 6 responses per hour (ideally the minimum interval between two responses should not be less than 10 minutes).
 * Approximately 80% of the questionnaires should be completed when in proximity of an environmental logger (e.g. Netatmo, Ubibot).
 * Please ensure that the iButton is in contact with your skin at all time. Do not wear the watch loose.
 
