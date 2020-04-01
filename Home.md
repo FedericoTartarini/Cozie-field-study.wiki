@@ -1,7 +1,7 @@
 Welcome to the Cozie-field-study wiki! This Wiki contains guides on how to set up the data loggers that were given to you and a copy of the participant information sheet.
 
 # Purpose of the study
-We ask you to please provide as accurate data as possible and to notify as soon as possible if there are any issues. __Please do not game the system__. The results of this experiment will be used to develop human thermal comfort models and will be used to inform the design of future sustainable buildings in the tropics. Trying to cheat the system will alter our database and affect this future outlook. Remember that you can withdraw from the study at any time.  
+We ask you to please provide as accurate data as possible and to notify as soon as possible if there are any issues. __Please do not game the system__. The results of this experiment will be used to develop human thermal comfort models and will be used to inform the design of future sustainable buildings in the tropics. Trying to cheat the system will alter our database and affect this future outlook. Remember that you can withdraw from the study at any time. This study was [approved](https://github.com/FedericoTartarini/Cozie-field-study/blob/master/documents/wiki/approval-letter.pdf) by UC Berkeley ethics committee
 
 ## Important notes
 * You should complete at least 42 questionnaires, using Cozie, per week.
@@ -30,10 +30,10 @@ We ask you to please provide as accurate data as possible and to notify as soon 
 > 3 data points at home; 5 data points at work; 2 survey in other location (bedroom and while commuting).
 
 ## Study completion
-At the end of the study you will receive a gift voucher has stated in the consent form you previously signed. [Consent to participate](https://github.com/FedericoTartarini/Cozie-field-study/blob/master/documents/wiki/consent-to-participate.pdf "Consent to participate")
+At the end of the study you will receive a gift voucher has stated in the [Consent to participate form](https://github.com/FedericoTartarini/Cozie-field-study/blob/master/documents/wiki/consent-to-participate.pdf "Consent to participate") you previously signed. You can download a copy of it using this [link](https://github.com/FedericoTartarini/Cozie-field-study/blob/master/documents/wiki/consent-to-participate.pdf "Consent to participate")
 
 # Equipment and Apps
-Please note that the [Fitbit](https://play.google.com/store/apps/details?id=com.fitbit.FitbitMobile&hl=en_SG) and the [[BEARS App|BEARS App]] must be installed on your phone and running in the background for the whole duration of the study. In addition, we would highly recommend that you also install the [Telegram App](https://play.google.com/store/apps/details?id=org.telegram.messenger&hl=en_SG). When prompted, please **allow all applications to use your location**, and Bluetooth capabilities. Please also keep in mind that the Mobile Data, Wi-Fi, Location services and Bluetooth should be on at all times.
+Please note that the [Fitbit](https://play.google.com/store/apps/details?id=com.fitbit.FitbitMobile&hl=en_SG) and the [[BEARS App|BEARS App]] must be installed on your phone and running in the background for the whole duration of the study. In addition, we would highly recommend that you also install the [Telegram App](https://play.google.com/store/apps/details?id=org.telegram.messenger&hl=en_SG). When prompted, please **allow all applications to use your location**, and Bluetooth capabilities. Please also keep in mind that the Mobile Data, Wi-Fi, Location services and Bluetooth should be on at all times, and battery saving features should be disabled for the BEARS app.
 
 ## Environmental loggers
 * [[Ubibot WS1 Pro|Ubibot WS1 Pro]]
