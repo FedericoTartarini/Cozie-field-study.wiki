@@ -19,18 +19,18 @@ We ask you to please provide as accurate data as possible and to notify as soon 
 
 ## Example Typical Day
 
-`Participant A` wakes up in the morning, deactivate the flight mode, and wears its Fitbit.
+`Participant A` wakes up in the morning. Turns on the phone or deactivate the flight mode and then wears the Fitbit.
 - After breakfast completes one survey.
-- On the way to work completes another survey after he/she has been commuting on the same vehicle (MRT, Bus, Taxi) for approximately 10 minutes.
-- While at work in the morning completes two surveys while at his/her desk, then goes for lunch.
-- After lunch in the afternoon he/she completes three surveys while at his/her desk.
+- On the way to work completes another survey after s/he has been commuting on the same vehicle (MRT, Bus, Taxi) for approximately 10 minutes.
+- While at work in the morning completes two surveys while at his/er desk, then goes for lunch.
+- After lunch in the afternoon s/he completes three surveys while at his/er desk.
 - Finally the participants goes home and completes three surveys, one before dinner, one while watching a movie and one in the bedroom. (Please try to complete as many surveys as possible while in same room as the environmental logger). 
 
 > During this typical day, Person(A) logged a total of 10 surveys (minimum average requirement is 6 surveys per day):
-> 3 data points at home; 5 data points at work; 2 survey in other location (bedroom and while commuting)
+> 3 data points at home; 5 data points at work; 2 survey in other location (bedroom and while commuting).
 
 ## Study completion
-At the end of the study you will receive a gift voucher has stated in the consent form you previously signed. If you would like to hold onto your Fitbit after the experiment, then we can discuss that option too. 
+At the end of the study you will receive a gift voucher has stated in the consent form you previously signed. [Project Presentation](files/project-presentation.pdf "Project Presentation PDF")
 
 # Equipment and Apps
 Please note that the [Fitbit](https://play.google.com/store/apps/details?id=com.fitbit.FitbitMobile&hl=en_SG) and the [[BEARS App|BEARS App]] must be installed on your phone and running in the background for the whole duration of the study. In addition, we would highly recommend that you also install the [Telegram App](https://play.google.com/store/apps/details?id=org.telegram.messenger&hl=en_SG). When prompted, please **allow all applications to use your location**, and Bluetooth capabilities. Please also keep in mind that the Mobile Data, Wi-Fi, Location services and Bluetooth should be on at all times.
