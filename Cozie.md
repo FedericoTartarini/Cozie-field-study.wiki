@@ -45,7 +45,7 @@ To modify the settings follow instructions below:
 3. Select your device.
 4. Select `Clock Faces`.
 5. Select `Cozie` clock face in the bottom bar.
-6. Click on `Settings`
+6. Update the app in need be then click on `Settings`
 
 <p align="center">
   <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/fitbit_flow_clock_face.png">
