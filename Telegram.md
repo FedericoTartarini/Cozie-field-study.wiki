@@ -5,8 +5,7 @@ For each field study a new Telegram Bot will be created. Please refer to the tab
 
 | Study name  | Telegram Bot |
 | ----------  | ------------- |
-| Cherek  | CherekBot  |
-| Dorn  | DornStudyBot  |
+| Dorn  | @DornStudyBot  |
 
 ## Instructions to activate the Bot
 * Install the Telegram App, and create an account if you do not have one.
