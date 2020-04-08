@@ -16,13 +16,25 @@ Initially you are given the option to choose `Comfy` or `Not Comfy`. After which
   <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/cozie_flow.png">
 </p>
 
-
 # Additional notes
 The Fitbit battery should last for approximately 4 days. The gray bar at the top shows the battery status. Alternatively you can check the battery status in the Fitbit app.
 
 Please ensure that the Wi-Fi, Bluetooth and Location services are turned on at all times.
 
 On the bottom left hand corner, a queue symbol (qxx) may be displayed whenever you finish recording a feedback. The number indicates the number of votes in the queue. The symbol should disappear whenever your Fitbit syncs with the app, if it does not disappear, try to manually sync the watch with the app and/or close and re-open the Fitbit app. If the q symbol does not disappear after a day or two please contact the main PI.
+
+# Pair versa with your phone
+1. Log-in into the App
+2. Click icon top left corner (avatar)
+3. Click on set-up new Device (please press yes if it ask you if are sure about it).
+4. Select your device See image below, Versa 1 on the left (has three buttons), Versa two on the right (has only one button).
+
+<p align="center">
+  <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/versa-versa-2.jpg">
+</p>
+
+5. Follow steps.
+
 
 # Cozie settings
 If you have not done it already please use this [link to download](https://gallery.fitbit.com/details/91bf2673-d158-40a0-9e9f-605817aa1528) to download the clock face.
