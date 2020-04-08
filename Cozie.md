@@ -42,8 +42,6 @@ On the bottom left hand corner, a queue symbol (qxx) may be displayed whenever y
 
 
 # Cozie settings
-If you have not done it already please use this [link to download](https://gallery.fitbit.com/details/91bf2673-d158-40a0-9e9f-605817aa1528) to download the clock face.
-
 To modify the settings follow instructions below: 
 1. Open the Fitbit app. 
 2. Click on the face icon (top left corner). 
@@ -57,10 +55,10 @@ To modify the settings follow instructions below:
 </p>
 
 ## User ID
-cherekXX (XX is the number on your Fitbit)
+Enter the user ID the researcher sent you (e.g. dornXX).
 
 ## Unique Experiment ID
-cherek
+Same as user ID but without number (e.g. dorn).
 
 ## Questions to be selected (in the following order)
 1. Thermal preference
@@ -72,5 +70,5 @@ cherek
 7. Any changes location/activity
 
 ## Buzz time
-Every hour
+Every two hours.
 
