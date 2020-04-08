@@ -25,8 +25,13 @@ On the bottom left hand corner, a queue symbol (qxx) may be displayed whenever y
 
 # Pair versa with your phone
 1. Log-in into the App
-2. Click icon top left corner (avatar)
-3. Click on set-up new Device (please press yes if it ask you if are sure about it).
+2. Click icon top left corner (avatar), see image below.
+3. Click on set-up new Device (please press yes if it ask you if are sure about it), see image below.
+
+<p align="center">
+  <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/pair-fitbit.png" width=50%>
+</p>
+
 4. Select your device See image below, Versa 1 on the left (has three buttons), Versa two on the right (has only one button).
 
 <p align="center">
