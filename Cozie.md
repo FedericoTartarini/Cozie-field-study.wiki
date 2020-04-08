@@ -30,7 +30,7 @@ On the bottom left hand corner, a queue symbol (qxx) may be displayed whenever y
 4. Select your device See image below, Versa 1 on the left (has three buttons), Versa two on the right (has only one button).
 
 <p align="center">
-  <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/versa-versa-2.jpg">
+  <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/versa-versa-2.jpg" width=50%>
 </p>
 
 5. Follow steps.
