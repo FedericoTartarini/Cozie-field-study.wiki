@@ -8,7 +8,7 @@ Ensure that you:
 This process will take approximately 30 minutes of your time.
 
 # 1. Set-up Telegram
-Follow [[these instructions|Telegram]] and set-up the Telegram app. Once done, send a message to the PI and inform him that you have started the conversation with the Bot. Wait for his response before proceeding to the next step.
+Follow [[these instructions|Telegram]] and set-up the Telegram app. 
 
 # 2. Set-up BEARS App
 Follow [[these instructions|Telegram]] to set-up the BEARS app.
