@@ -36,7 +36,7 @@ Follow these steps:
 
 ## Change the Wi-Fi network
 1. Install the Ubibot App ([Play Store](https://play.google.com/store/apps/details?id=com.cloudforce.ubibot&hl=en), [Apple Store](https://apps.apple.com/us/app/ubibot/id1237146577))
-2. Log in using your credentials (BUDS username and password)
+2. Log in using your credentials.
 2. Click on Setup Device (bottom bar) > Change device Network.
 3. Follow the instructions provided.
 
