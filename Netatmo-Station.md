@@ -20,7 +20,7 @@ Follow these steps:
 2. [Follow this guide](https://www.youtube.com/watch?time_continue=71&v=9n8FLmY8aWo&feature=emb_logo)
 
 ## Change the Wi-Fi network
-1. Install the Ubibot App and log in.
+1. Install the Netatmo App and log in.
 2. Press on the three horizontal lines in the top left corner.
 3. Press `settings`
 4. In `My Stations` select the station you have (same number as on your Fitbit watch).
