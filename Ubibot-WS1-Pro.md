@@ -34,7 +34,10 @@ Follow these steps:
   <img src="https://github.com/FedericoTartarini/Cozie-field-study/blob/master/images/wiki/ubibot_change_sync.png" width=500>
 </p>
 
-## Change the Wi-Fi network
+## Change the Wi-Fi network using your laptop
+[![Video](http://img.youtube.com/vi/gLF4rcf29EQ/0.jpg)](http://www.youtube.com/watch?v=gLF4rcf29EQ)
+
+## Change the Wi-Fi network using your smartphone
 1. Install the Ubibot App ([Play Store](https://play.google.com/store/apps/details?id=com.cloudforce.ubibot&hl=en), [Apple Store](https://apps.apple.com/us/app/ubibot/id1237146577))
 2. Log in using your credentials.
 2. Click on Setup Device (bottom bar) > Change device Network.
