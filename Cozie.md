@@ -3,6 +3,9 @@ You can use this [link to download](https://gallery.fitbit.com/details/91bf2673-
 # Survey flow
 Initially you are given the option to choose `Comfy` or `Not Comfy`. After which, a series of more detailed prompts corresponding to the various comfort parameters will follow. Once you have answered all the questions, the screen will display `Your feedback has been received`.
 
+A quick tutorial on how to complete the survey.
+[![Video](http://img.youtube.com/vi/1VWS64-nrCQ/0.jpg)](http://www.youtube.com/watch?v=1VWS64-nrCQ)
+
 # Questions to select
 1. _Thermal preference_ - Please report if you like the thermal environment around you as it is, or if you prefer to be cooler or warmer.
 2. _Indoor Outdoor_ - Are you indoor (inside building, MRT, shopping mall, Taxi, Car, Boat) or outdoor (beach, park, balcony, boat outdoor)
@@ -71,4 +74,6 @@ Same as user ID but without number (e.g. dorn).
 
 ## Buzz time
 Every two hours.
+
+
 
