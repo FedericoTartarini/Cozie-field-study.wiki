@@ -19,7 +19,11 @@ Follow these steps:
 1. Install the Netatmo App and log in.
 2. [Follow this guide](https://www.youtube.com/watch?time_continue=71&v=9n8FLmY8aWo&feature=emb_logo)
 
-## Change the Wi-Fi network
+
+## Change the Wi-Fi network using your laptop
+[![Video](http://img.youtube.com/vi/qJH0zxjxDY0/0.jpg)](http://www.youtube.com/watch?v=qJH0zxjxDY0)
+
+## Change the Wi-Fi network using your phone
 1. Install the Netatmo App and log in.
 2. Press on the three horizontal lines in the top left corner.
 3. Press `settings`
