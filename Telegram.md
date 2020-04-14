@@ -13,7 +13,7 @@ For each field study a new Telegram Bot will be created. Please refer to the tab
 * Start the conversation with the Bot
 * Start a conversation with @userinfobot, start the conversation and note down your ID.
 
-[![Video](http://img.youtube.com/vi/-pdYK9Xg8Jw/0.jpg)](http://www.youtube.com/watch?v=-pdYK9Xg8Jw)
+{media}(youtube::-pdYK9Xg8Jw::420)
 
 ## How to communicate with the Bot
 You can send to the Bot a list of predefined requests and the Bot will reply to your request in within few minutes. Remember the Bot is not a person is a computer. If you want to know which requests you can type `Help` and send the Bot a message. The Bot will send you the list of commands allowed. If you send him a request that it does not know how to handle it, the Bot will send you a list of the requests available.
