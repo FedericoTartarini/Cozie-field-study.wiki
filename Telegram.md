@@ -13,6 +13,7 @@ For each field study a new Telegram Bot will be created. Please refer to the tab
 * Start the conversation with the Bot
 * Start a conversation with @userinfobot, start the conversation and note down your ID.
 
+This video shows you how to add the Bots.
 [![Video](http://img.youtube.com/vi/XAzOM9WkpUM/0.jpg)](http://www.youtube.com/watch?v=XAzOM9WkpUM)
 
 ## How to communicate with the Bot
